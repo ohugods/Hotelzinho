@@ -107,6 +107,15 @@ const Footer = () => {
             >
               Hugo Dalmasio
             </a>
+            , que também faz o{' '}
+            <a
+              href="https://spotflow.site"
+              target="_blank"
+              rel="nofollow noopener"
+              className="developer-link"
+            >
+              SpotFlow
+            </a>
           </p>
         </div>
       </div>

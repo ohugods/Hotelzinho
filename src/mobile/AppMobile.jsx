@@ -35,6 +35,9 @@ const AppMobile = () => {
         <a href="https://linkedin.com/in/hugods" target="_blank" rel="noopener noreferrer" className="m-credits-link">
           Desenvolvido por Hugo Dalmasio
         </a>
+        <a href="https://spotflow.site" target="_blank" rel="nofollow noopener" className="m-credits-link">
+          , que também faz o SpotFlow
+        </a>
       </footer>
     </div>
   )
